@@ -1,22 +1,21 @@
 {
   "data": {
-    "id": "dis_pMWxenM7K3iR2oG7IfOM4",
+    "id": "dis_3NlogbyxNd3tua6yGBrWlr",
     "attributes": {
       "name": "Limited time discount code!",
-      "code": "LTDKKYYPT3WY",
+      "code": "LTD55EKCSXYB",
       "amount": 20,
-      "expires_at": "2026-12-08T07:13:10.485Z",
+      "expires_at": "2026-12-08T22:38:13.020Z",
       "applies_to_products": [
-        "prod_5P3uPzHqmIapdYrfcN3kYa",
-        "prod_4KKOyL4xExMtlhf3JaPBa8",
-        "prod_5E7U1fS3URoEtdjqJr3R9d",
-        "prod_7bSjj3UImBhfsYHclXQHt4",
-        "prod_4GWzcIFPubIXjTBvzo9pKA",
-        "prod_4EC2CMwyCoPAeJ6GhKabZd",
+        "prod_1b0GJj59ORMjGvf2G1Czjh",
+        "prod_zdNmz3m6JfzZNXjWwyEYC",
+        "prod_3Ni06bDdsm6gJntYKRDiCo",
+        "prod_6sDiC5PdavUVNvWsgU1oNJ",
+        "prod_3RBS5pN9hDwM700ZAt7i63",
         "prod_4HV43h2tqQRp4ngVs8fOwh",
         "prod_7Afxj3jdiMxWf0ZU0251V2",
         "prod_34XVCvgDFmS40gbUSaQm90",
-        "prod_zdNmz3m6JfzZNXjWwyEYC"
+        "prod_1JQRbXEWbRAsptLAEsfw8F"
       ]
     }
   }
