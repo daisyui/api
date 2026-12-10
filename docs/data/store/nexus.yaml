@@ -1,11 +1,11 @@
-title: Nexus Dashboard 4.1
+title: Nexus Dashboard 5.0
 # buy_now_url: "https://daisyui.lemonsqueezy.com/checkout/buy/2a4d3f50-8ffd-4857-a8d8-513a66bc273a"
 # ref: Db6q2
 price: 6900
 from_price: 6900
 to_price: 49900
 created_at: 2024-04-28
-updated_at: 2026-08-21
+updated_at: 2026-12-10
 bannerTitle: Looking for a startup template too?
 banner:
   Get Nexus dashboard template + [Scalo startup template](/store/scalo/) as a bundle and save up to $99! <br/>
@@ -24,11 +24,12 @@ desc: |-
 
   Including:
     - All pages
-    - 8 dashboard layouts (CRM, e-commerce, Gen-AI, Growth, AI Ops, Corporate Finance, Site Reliability Engineering, Security Operations)
+    - 9 dashboard layouts (CRM, e-commerce, Gen-AI, Growth, AI Ops, Corporate Finance, Site Reliability Engineering, Security Operations, Workflow)
     - Landing page
     - 10 e-commerce pages with tables, forms, cards, etc
     - File manager app layout
     - Chat app layout
+    - Agent app with 10 pages
     - 4 pages for the gen-AI app (home, images, content creator, library)
     - Agentic Storage UI
     - 4 auth pages including login, register, password reset
@@ -59,7 +60,7 @@ media:
     ratio: 16/9
   - type: image
     sm: https://img.daisyui.com/images/store/small/nexus/nexus-v4-1.webp
-    lg: https://img.daisyui.com/images/store/large/nexus/nexus-v4.1-1.webp
+    lg: https://img.daisyui.com/images/store/large/nexus/nexus-v5.webp
   - type: image
     sm: https://img.daisyui.com/images/store/small/nexus/nexus-v4-2.webp
     lg: https://img.daisyui.com/images/store/large/nexus/nexus-v4-2.webp
@@ -145,6 +146,11 @@ faq:
   - Q: I don't need all frameworks, can I buy only a specific version for a lower price?
     A: The price is not the total of all framework versions, buying the Team or Enterprise license gives you access to all frameworks at once. This way, you will have access to all versions, you can compare the file structure and code, and choose the best framework for your project. Later on if you need to switch framework, you can easily do that without paying again. All packages will receive updates and bug fixes for all frameworks.
 changelog:
+  - version: 5.0
+    changes:
+      - Added Workflow dashboard
+      - Added Agent app with 10 pages
+      - Updated all frameworks to the latest versions
   - version: 4.1
     changes:
       - Added 2 new dashboard layouts (Site Reliability Engineering, Security Operations)
