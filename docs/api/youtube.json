@@ -206,13 +206,13 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "flrwhtk81NQTGvFUyttR2S_DTV8",
+    "etag": "fqBrdX8TnxkQVAPl7Y18rxS6F0w",
     "id": "PPXktTJXMPE",
     "snippet": {
       "publishedAt": "2025-01-22T00:00:55Z",
       "channelId": "UCMCcqbJpyL3LAv3PJeYz2bg",
       "title": "Build a Mobile App Fast! React + Capacitor + Tailwind + DaisyUI",
-      "description": "Build a Mobile App Fast! React + Capacitor + Tailwind + DaisyUI\n#daisyui #tailwindcss #reactjs #capacitorjs \n\n🚀 Build & Deploy a Mobile App with React, Capacitor, TailwindCSS & DaisyUI – Step by Step! 🎨📱\n\nIn this tutorial, I'll guide you through the entire process of setting up a mobile app using React, Capacitor, TailwindCSS, and DaisyUI. Whether you're a beginner or an experienced developer, this step-by-step guide will help you integrate TailwindCSS and DaisyUI seamlessly, giving your app a clean and modern design.\n\nBut that’s not all! I’ll also walk you through the Capacitor JS commands needed to package and deploy your app on iOS and Android—so you can take your project from development to a fully functional mobile app! 🚀\n\n⏱️ Chapters\n=================\n00:00 - Introduction\n01:58 - Step 1 - Create vite react typescript project\n05:46 - Step 2 - Add DaisyUI\n08:17 - Step 3 - Add Capacitor\n11:05 - Step 4 - Deploy on Device\n\nInstallation & Setup Guides\n- Capacitor CLI Commands: https://capacitorjs.com/docs/getting-started\n- Building & Deploying with Capacitor: https://capacitorjs.com/docs/guides/building-your-app\n- Adding TailwindCSS to a Project: https://tailwindcss.com/docs/installation\n- Using DaisyUI Components: https://daisyui.com/components/\n\nMS Code Ionic Plugin\n- https://ionicframework.com/docs/intro/vscode-extension\n\nSource Code\n- https://github.com/aaronksaunders/my-daisyui-capacitor-project\n\n ---\n⚡ \"For teams or developers looking for specialized advisory on the Vue, React, Ionic Framework, and Capacitor stack for mobile apps, I offer targeted consulting sessions. Feel free to get in touch to discuss how I can help.\"\n\n- 🎥 [YouTube Channel](https://www.youtube.com/channel/UCMCcqbJpyL3LAv3PJeYz2bg/)\n- 🐦 [Twitter](https://x.com/aaronksaunders)\n- 💼 [LinkedIn](https://www.linkedin.com/in/aaronksaunders/)\n- 🌐 [GitHub](https://github.com/aaronksaunders)\n---\n\n#React #Capacitor #TailwindCSS #DaisyUI #MobileApp #WebDevelopment #uiux",
+      "description": "🚀 Need this built for production? Clearly Innovative (Washington, DC) builds mobile, web and AI-assisted apps. Free 45-min consultation: https://www.clearlyinnovative.com/contact\n🛠 React Native & Ionic app development: https://www.clearlyinnovative.com/react-native-ionic-app-development\n\nBuild a Mobile App Fast! React + Capacitor + Tailwind + DaisyUI\n#daisyui #tailwindcss #reactjs #capacitorjs \n\n🚀 Build & Deploy a Mobile App with React, Capacitor, TailwindCSS & DaisyUI – Step by Step! 🎨📱\n\nIn this tutorial, I'll guide you through the entire process of setting up a mobile app using React, Capacitor, TailwindCSS, and DaisyUI. Whether you're a beginner or an experienced developer, this step-by-step guide will help you integrate TailwindCSS and DaisyUI seamlessly, giving your app a clean and modern design.\n\nBut that’s not all! I’ll also walk you through the Capacitor JS commands needed to package and deploy your app on iOS and Android—so you can take your project from development to a fully functional mobile app! 🚀\n\n⏱️ Chapters\n=================\n00:00 - Introduction\n01:58 - Step 1 - Create vite react typescript project\n05:46 - Step 2 - Add DaisyUI\n08:17 - Step 3 - Add Capacitor\n11:05 - Step 4 - Deploy on Device\n\nInstallation & Setup Guides\n- Capacitor CLI Commands: https://capacitorjs.com/docs/getting-started\n- Building & Deploying with Capacitor: https://capacitorjs.com/docs/guides/building-your-app\n- Adding TailwindCSS to a Project: https://tailwindcss.com/docs/installation\n- Using DaisyUI Components: https://daisyui.com/components/\n\nMS Code Ionic Plugin\n- https://ionicframework.com/docs/intro/vscode-extension\n\nSource Code\n- https://github.com/aaronksaunders/my-daisyui-capacitor-project\n\n ---\n⚡ \"For teams or developers looking for specialized advisory on the Vue, React, Ionic Framework, and Capacitor stack for mobile apps, I offer targeted consulting sessions. Feel free to get in touch to discuss how I can help.\"\n\n- 🎥 [YouTube Channel](https://www.youtube.com/channel/UCMCcqbJpyL3LAv3PJeYz2bg/)\n- 🐦 [Twitter](https://x.com/aaronksaunders)\n- 💼 [LinkedIn](https://www.linkedin.com/in/aaronksaunders/)\n- 🌐 [GitHub](https://github.com/aaronksaunders)\n---\n\n#React #Capacitor #TailwindCSS #DaisyUI #MobileApp #WebDevelopment #uiux",
       "thumbnails": {
         "default": {
           "url": "https://i.ytimg.com/vi/PPXktTJXMPE/default.jpg",
@@ -265,7 +265,7 @@
       "defaultLanguage": "en",
       "localized": {
         "title": "Build a Mobile App Fast! React + Capacitor + Tailwind + DaisyUI",
-        "description": "Build a Mobile App Fast! React + Capacitor + Tailwind + DaisyUI\n#daisyui #tailwindcss #reactjs #capacitorjs \n\n🚀 Build & Deploy a Mobile App with React, Capacitor, TailwindCSS & DaisyUI – Step by Step! 🎨📱\n\nIn this tutorial, I'll guide you through the entire process of setting up a mobile app using React, Capacitor, TailwindCSS, and DaisyUI. Whether you're a beginner or an experienced developer, this step-by-step guide will help you integrate TailwindCSS and DaisyUI seamlessly, giving your app a clean and modern design.\n\nBut that’s not all! I’ll also walk you through the Capacitor JS commands needed to package and deploy your app on iOS and Android—so you can take your project from development to a fully functional mobile app! 🚀\n\n⏱️ Chapters\n=================\n00:00 - Introduction\n01:58 - Step 1 - Create vite react typescript project\n05:46 - Step 2 - Add DaisyUI\n08:17 - Step 3 - Add Capacitor\n11:05 - Step 4 - Deploy on Device\n\nInstallation & Setup Guides\n- Capacitor CLI Commands: https://capacitorjs.com/docs/getting-started\n- Building & Deploying with Capacitor: https://capacitorjs.com/docs/guides/building-your-app\n- Adding TailwindCSS to a Project: https://tailwindcss.com/docs/installation\n- Using DaisyUI Components: https://daisyui.com/components/\n\nMS Code Ionic Plugin\n- https://ionicframework.com/docs/intro/vscode-extension\n\nSource Code\n- https://github.com/aaronksaunders/my-daisyui-capacitor-project\n\n ---\n⚡ \"For teams or developers looking for specialized advisory on the Vue, React, Ionic Framework, and Capacitor stack for mobile apps, I offer targeted consulting sessions. Feel free to get in touch to discuss how I can help.\"\n\n- 🎥 [YouTube Channel](https://www.youtube.com/channel/UCMCcqbJpyL3LAv3PJeYz2bg/)\n- 🐦 [Twitter](https://x.com/aaronksaunders)\n- 💼 [LinkedIn](https://www.linkedin.com/in/aaronksaunders/)\n- 🌐 [GitHub](https://github.com/aaronksaunders)\n---\n\n#React #Capacitor #TailwindCSS #DaisyUI #MobileApp #WebDevelopment #uiux"
+        "description": "🚀 Need this built for production? Clearly Innovative (Washington, DC) builds mobile, web and AI-assisted apps. Free 45-min consultation: https://www.clearlyinnovative.com/contact\n🛠 React Native & Ionic app development: https://www.clearlyinnovative.com/react-native-ionic-app-development\n\nBuild a Mobile App Fast! React + Capacitor + Tailwind + DaisyUI\n#daisyui #tailwindcss #reactjs #capacitorjs \n\n🚀 Build & Deploy a Mobile App with React, Capacitor, TailwindCSS & DaisyUI – Step by Step! 🎨📱\n\nIn this tutorial, I'll guide you through the entire process of setting up a mobile app using React, Capacitor, TailwindCSS, and DaisyUI. Whether you're a beginner or an experienced developer, this step-by-step guide will help you integrate TailwindCSS and DaisyUI seamlessly, giving your app a clean and modern design.\n\nBut that’s not all! I’ll also walk you through the Capacitor JS commands needed to package and deploy your app on iOS and Android—so you can take your project from development to a fully functional mobile app! 🚀\n\n⏱️ Chapters\n=================\n00:00 - Introduction\n01:58 - Step 1 - Create vite react typescript project\n05:46 - Step 2 - Add DaisyUI\n08:17 - Step 3 - Add Capacitor\n11:05 - Step 4 - Deploy on Device\n\nInstallation & Setup Guides\n- Capacitor CLI Commands: https://capacitorjs.com/docs/getting-started\n- Building & Deploying with Capacitor: https://capacitorjs.com/docs/guides/building-your-app\n- Adding TailwindCSS to a Project: https://tailwindcss.com/docs/installation\n- Using DaisyUI Components: https://daisyui.com/components/\n\nMS Code Ionic Plugin\n- https://ionicframework.com/docs/intro/vscode-extension\n\nSource Code\n- https://github.com/aaronksaunders/my-daisyui-capacitor-project\n\n ---\n⚡ \"For teams or developers looking for specialized advisory on the Vue, React, Ionic Framework, and Capacitor stack for mobile apps, I offer targeted consulting sessions. Feel free to get in touch to discuss how I can help.\"\n\n- 🎥 [YouTube Channel](https://www.youtube.com/channel/UCMCcqbJpyL3LAv3PJeYz2bg/)\n- 🐦 [Twitter](https://x.com/aaronksaunders)\n- 💼 [LinkedIn](https://www.linkedin.com/in/aaronksaunders/)\n- 🌐 [GitHub](https://github.com/aaronksaunders)\n---\n\n#React #Capacitor #TailwindCSS #DaisyUI #MobileApp #WebDevelopment #uiux"
       },
       "defaultAudioLanguage": "en-US"
     },
@@ -736,7 +736,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "L7BtuNme262LRrvJO_dMENU_uj8",
+    "etag": "unPFTCNYk8iUDI9KYXmsA_rBm4o",
     "id": "aQA4O3Njb0w",
     "snippet": {
       "publishedAt": "2025-04-02T12:59:12Z",
@@ -2541,7 +2541,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "7nRbMylqTZ9FXMKQ1WETRPWdqls",
+    "etag": "QiwN8iuQ1YDwhAOS5cSRB1qGv8E",
     "id": "I78f5Atoa-Y",
     "snippet": {
       "publishedAt": "2023-05-30T14:47:05Z",
@@ -2742,7 +2742,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "pNl2wFJ-36uid3LLJPgTWuO0x8A",
+    "etag": "UJ6sMgHumzBeFF-sSNQ0oafJ0Ic",
     "id": "SDK_UKMzgyE",
     "snippet": {
       "publishedAt": "2023-10-13T23:32:35Z",
@@ -2805,7 +2805,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "uWnMKyrhjMB2Vl-bRlZcBUZenj8",
+    "etag": "cBsei57wuwF17IkohwQwCplKaH0",
     "id": "th8OswsAq6Q",
     "snippet": {
       "publishedAt": "2023-10-07T01:36:37Z",
@@ -3152,7 +3152,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "tdL3A77sU3ie9P0y8LaAS518oCI",
+    "etag": "LhHusCHLSxTqrfkWNpFx1cWSDq8",
     "id": "JN4uI4cNljE",
     "snippet": {
       "publishedAt": "2023-06-03T22:28:36Z",
@@ -4815,7 +4815,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "220P2jKCK4ReSmZ9dQ8KpMa-lMM",
+    "etag": "95gk6GpYzTv8HTONo4fNsdA_swk",
     "id": "1VC8ps7EI18",
     "snippet": {
       "publishedAt": "2023-09-16T02:45:00Z",
@@ -5387,7 +5387,7 @@
       "publishedAt": "2023-07-22T03:00:34Z",
       "channelId": "UCDSn4Ql7fuyjxsSNOws81iQ",
       "title": "เขียน TailwindCSS ให้สั้นลงด้วย DaisyUI",
-      "description": "ใครที่ใช้ TailwindCSS ไปซักพักแล้วรู้สึกว่าเอ๊ะ Class ที่เราเขียนมันยาววว ซะเหลือเกิน กว่าจะอ่านให้เก็ทแต่ละทีเล่นซะหัวหมุน มาลองรู้จักกับ DaisyUI ที่จะทำให้เพื่อนๆ เขียน TailwindCSS ให้มันสั้นลงกันเถอะ!\n\nลิงก์สอน  TailwindCSS  https://www.youtube.com/watch?v=dDf_fNbqUYM&t=21s\n\nลิงก์ DaisyUI https://daisyui.com/\n\nมาแบ่งปันความรู้ แชร์ประสบการณ์ใน Community borntoDev ได้ที่ https://discord.com/invite/wam6MYrfND\nเข้าร่วมกลุ่ม Facebook Community ได้ที่ https://www.facebook.com/groups/24251... \nสนใจจัดอบรมออฟไลน์ ดูรายละเอียดได้ที่นี่ https://www.borntodev.com/borntodev-f... \n\n▲ ติดตามช่องของเราได้ที่ : https://bit.ly/SubBorntoDev\n▲ Facebook : https://www.facebook.com/borntodev\n▲ Website : http://www.borntodev.com/\n\n🦖BorntoDev Channel คือ ช่องยูทูปที่เน้นสาระด้านเทคโนโลยี การพัฒนาโปรแกรม ไปพร้อมกับความสนุกสนาน และ รอยยิ้มเข้าไว้ด้วยกันทั้งในรูปแบบบทเรียน และ vlog เพื่อการเปลี่ยนรูปแบบการเรียนรู้ด้านการพัฒนาโปรแกรม และ เทคโนโลยีแบบเดิม ๆ ที่เป็นเรื่องเฉพาะกลุ่มให้เข้าถึง เข้าใจได้ง่ายยิ่งขึ้น โดยพัฒนาเน้นไปที่รูปแบบการนำเสนอใหม่ ๆ ที่เป็นมิตรกับทุกคน\n\n▲ กิจกรรมใน Channel BorntoDev เป็นส่วนหนึ่งในการดำเนินงานของ บริษัท บอร์นทูเดฟ จำกัด ���ี่เปิดรับ Partners ที่สนใจร่วมเปลี่ยนแปลงให้สังคมไทยเป็นสังคมด้านวิทยาศาสตร์ และ เทคโนโลยีมากยิ่งขึ้น หากคุณสนใจสนับสนุน และ ก้าวไปพร้อมกัน สามารถติดต่อร่วมงานได้แล้ววันนี้\n\n▲ ติดต่อโฆษณา สนับสนุน และ ร่วมงานได้ที่: support@borntoDev.com",
+      "description": "ใครที่ใช้ TailwindCSS ไปซักพักแล้วรู้สึกว่าเอ๊ะ Class ที่เราเขียนมันยาววว ซะเหลือเกิน กว่าจะอ่านให้เก็ทแต่ละทีเล่นซะหัวหมุน มาลองรู้จักกับ DaisyUI ที่จะทำให้เพื่อนๆ เขียน TailwindCSS ให้มันสั้นลงกันเถอะ!\n\nลิงก์สอน  TailwindCSS  https://www.youtube.com/watch?v=dDf_fNbqUYM&t=21s\n\nลิงก์ DaisyUI https://daisyui.com/\n\nมาแบ่งปันความรู้ แชร์ประสบการณ์ใน Community borntoDev ได้ที่ https://discord.com/invite/wam6MYrfND\nเข้าร่วมกลุ่ม Facebook Community ได้ที่ https://www.facebook.com/groups/24251... \nสนใจจัดอบรมออฟไลน์ ดูรายละเอียดได้ที่นี่ https://www.borntodev.com/borntodev-f... \n\n▲ ติดตามช่องของเราได้ที่ : https://bit.ly/SubBorntoDev\n▲ Facebook : https://www.facebook.com/borntodev\n▲ Website : http://www.borntodev.com/\n\n🦖BorntoDev Channel คือ ช่องยูทูปที่เน้นสาระด้านเทคโนโลยี การพัฒนาโปรแกรม ไปพร้อมกับความสนุกสนาน และ รอยยิ้มเข้าไว้ด้วยกันทั้งในรูปแบบบทเรียน และ vlog เพื่อการเปลี่ยนรูปแบบการเรียนรู้ด้านการพัฒนาโปรแกรม และ เทคโนโลยีแบบเดิม ๆ ที่เป็นเรื่องเฉพาะกลุ่มให้เข้าถึง เข้าใจได้ง่ายยิ่งขึ้น โดยพัฒนาเน้นไปที่รูปแบบการนำเสนอใหม่ ๆ ที่เป็นมิตรกับทุกคน\n\n▲ กิจกรรมใน Channel BorntoDev เป็นส่วนหนึ่งในการดำเนินงานของ บริษัท บอร์นทูเดฟ จำกัด ที่เปิดรับ Partners ที่สนใจร่วมเปลี่ยนแปลงให้สังคมไทยเป็นสังคมด้านวิทยาศาสตร์ และ เทคโนโลยีมากยิ่งขึ้น หากคุณสนใจสนับสนุน และ ก้าวไปพร้อมกัน สามารถติดต่อร่วมงานได้แล้ววันนี้\n\n▲ ติดต่อโฆษณา สนับสนุน และ ร่วมงานได้ที่: support@borntoDev.com",
       "thumbnails": {
         "default": {
           "url": "https://i.ytimg.com/vi/uK5fEIiFEAI/default.jpg",
@@ -5433,7 +5433,7 @@
       "defaultLanguage": "th",
       "localized": {
         "title": "เขียน TailwindCSS ให้สั้นลงด้วย DaisyUI",
-        "description": "ใครที่ใช้ TailwindCSS ไปซักพักแล้วรู้สึกว่าเอ๊ะ Class ที่เราเขียนมันยาววว ซะเหลือเกิน กว่าจะอ่านให้เก็ทแต่ละทีเล่นซะหัวหมุน มาลองรู้จักกับ DaisyUI ที่จะทำให้เพื่อนๆ เขียน TailwindCSS ให้มันสั้นลงกันเถอะ!\n\nลิงก์สอน  TailwindCSS  https://www.youtube.com/watch?v=dDf_fNbqUYM&t=21s\n\nลิงก์ DaisyUI https://daisyui.com/\n\nมาแบ่งปันความรู้ แชร์ประสบการณ์ใน Community borntoDev ได้ที่ https://discord.com/invite/wam6MYrfND\nเข้าร่วมกลุ่ม Facebook Community ได้ที่ https://www.facebook.com/groups/24251... \nสนใจจัดอบรมออฟไลน์ ดูรายละเอียดได้ที่นี่ https://www.borntodev.com/borntodev-f... \n\n▲ ติดตามช่องของเราได้ที่ : https://bit.ly/SubBorntoDev\n▲ Facebook : https://www.facebook.com/borntodev\n▲ Website : http://www.borntodev.com/\n\n🦖BorntoDev Channel คือ ช่องยูทูปที่เน้นสาระด้านเทคโนโลยี การพัฒนาโปรแกรม ไปพร้อมกับความสนุกสนาน และ รอยยิ้มเข้าไว้ด้วยกันทั้งในรูปแบบบทเรียน และ vlog เพื่อการเปลี่ยนรูปแบบการเรียนรู้ด้านการพัฒนาโปรแกรม และ เทคโนโลยีแบบเดิม ๆ ที่เป็นเรื่องเฉพาะกลุ่มให้เข้าถึง เข้าใจได้ง่ายยิ่งขึ้น โดยพัฒนาเน้นไปที่รูปแ���บการนำเสนอใหม่ ๆ ที่เป็นมิตรกับทุกคน\n\n▲ กิจกรรมใน Channel BorntoDev เป็นส่วนหนึ่งในการดำเนินงานของ บริษัท บอร์นทูเดฟ จำกัด ที่เปิดรับ Partners ที่สนใจร่วมเปลี่ยนแปลงให้สังคมไทยเป็นสังคมด้านวิทยาศาสตร์ และ เทคโนโลยีมากยิ่งขึ้น หากคุณสนใจสนับสนุน และ ก้าวไปพร้อมกัน สามารถติดต่อร่วมงานได้แล้ววันนี้\n\n▲ ติดต่อโฆษณา สนับสนุน และ ร่วมงานได้ที่: support@borntoDev.com"
+        "description": "ใครที่ใช้ TailwindCSS ไปซักพักแล้วรู้สึกว่าเอ๊ะ Class ที่เราเขียนมันยาววว ซะเหลือเกิน กว่าจะอ่านให้เก็ทแต่ละทีเล่นซะหัวหมุน มาลองรู้จักกับ DaisyUI ที่จะทำให้เพื่อนๆ เขียน TailwindCSS ให้มันสั้นลงกันเถอะ!\n\nลิงก์สอน  TailwindCSS  https://www.youtube.com/watch?v=dDf_fNbqUYM&t=21s\n\nลิงก์ DaisyUI https://daisyui.com/\n\nมาแบ่งปันความรู้ แชร์ประสบการณ์ใน Community borntoDev ได้ที่ https://discord.com/invite/wam6MYrfND\nเข้าร่วมกลุ่ม Facebook Community ได้ที่ https://www.facebook.com/groups/24251... \nสนใจจัดอบรมออฟไลน์ ดูรายละเอียดได้ที่นี่ https://www.borntodev.com/borntodev-f... \n\n▲ ติดตามช่องของเราได้ที่ : https://bit.ly/SubBorntoDev\n▲ Facebook : https://www.facebook.com/borntodev\n▲ Website : http://www.borntodev.com/\n\n🦖BorntoDev Channel คือ ช่องยูทูปที่เน้นสาระด้านเทคโนโลยี การพัฒนาโปรแกรม ไปพร้อมกับความสนุกสนาน และ รอยยิ้มเข้าไว้ด้วยกันทั้งในรูปแบบบทเรียน และ vlog เพื่อการเปลี่ยนรูปแบบการเรียนรู้ด้านการพัฒนาโปรแกรม และ เทคโนโลยีแบบเดิม ๆ ที่เป็นเรื่องเฉพาะกลุ่มให้เข้าถึง เข้าใจได้ง่ายยิ่งขึ้น โดยพัฒนาเน้นไปที่รูปแบบการนำเสนอใหม่ ๆ ที่เป็นมิตรกับทุกคน\n\n▲ กิจกรรมใน Channel BorntoDev เป็นส่วนหนึ่งในการดำเนินงานของ บริษัท บอร์นทูเดฟ จำกัด ที่เปิดรับ Partners ที่สนใจร่วมเปลี่ยนแปลงให้สังคมไทยเป็นสังคมด้านวิทยาศาสตร์ และ เทคโนโลยีมากยิ่งขึ้น หากคุณสนใจสนับสนุน และ ก้าวไปพร้อมกัน สามารถติดต่อร่วมงานได้แล้ววันนี้\n\n▲ ติดต่อโฆษณา สนับสนุน และ ร่วมงานได้ที่: support@borntoDev.com"
       },
       "defaultAudioLanguage": "th"
     },
@@ -5497,7 +5497,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "atN9ak5pT708gVIWWKv6E2M9jjk",
+    "etag": "_ILODlUcqCYB0k8ahcNgiTFrBfU",
     "id": "-elV2erzt10",
     "snippet": {
       "publishedAt": "2023-07-10T07:30:10Z",
@@ -6394,7 +6394,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "K1B7AzfuP3qVp0TH3usg5MtVG1g",
+    "etag": "7g0fstbjuoHd8lekTSB4BHQd7jo",
     "id": "ifbQ3S2bWyc",
     "snippet": {
       "publishedAt": "2023-03-07T11:00:37Z",
@@ -7140,7 +7140,7 @@
       "publishedAt": "2022-10-24T19:00:04Z",
       "channelId": "UCR26qtZ2AUqh2Tdx0ep6lQg",
       "title": "Listagem com Vue, Laravel e DaisyUI",
-      "description": "➤ SEJA MEMBRO: http://bit.ly/seja-membro-clube-full-stack\n➤ CURSOS NA UDEMY: https://bit.ly/cursos-clube-udemy\n➤ ASSINE NOSSA NEWSLETTER: https://www.getrevue.co/profile/clube-full-stack\n_\n👇Principais Playlists\n🔥 - Site com Typescript:  http://bit.ly/site-com-typescript\n🔥 - PHP profissional Orientado a Objetos: https://bit.ly/php-profissional-orientado-a-objetos\n🔥 - PHP Profissional: http://bit.ly/php-profissional-youyube\n🔥 - PHP para quem entende PHP: https://bit.ly/php-para-quem-entende-php\n🔥 - Editando linha dinamicamente com js puro: https://bit.ly/editando-linha-dinamicamente-com-js-puro\n🔥- Sistema de Templates do Zero: https://bit.ly/sistema-templates-do-zero-com-php\n🔥 - Git e GitHub na prática: https://bit.ly/git-e-github-na-pratica\n🔥 - Criando uma Query Builder com TDD no PHP: https://bit.ly/criando-query-builder-com-tdd-no-php\n🔥 - Sistema de Rotas com PHP: https://bit.ly/rotas-simples-com-php\n🔥 - PHP: https://bit.ly/aulas-de-php\n🔥 - Typescript para iniciantes: http://bit.ly/typescript-para-iniciantes\n🔥 - Novidades do PHP 8: http://bit.ly/novidades-php-8\n🔥 - Como configurar ambiente PHP no windows: https://bit.ly/ambiente-php-no-windows\n🔥 - Javascript para Iniciantes: http://bit.ly/javascript-iniciantes\n🔥 - Javascript Fundamental: http://bit.ly/javascript-fundamental\n🔥 - Checkout Pagseguro: http://bit.ly/checkout-pagseguro-youtube\n🔥 - Checkout Transparente Pagseguro: http://bit.ly/checkout-transparente-pagseguro\n🔥 - Assinaturas Pagseguro: http://bit.ly/assinaturas-pagseguro\n🔥 - Laravel 5.5: http://bit.ly/laravel55-youtube\n🔥 - Lumen 8 - http://bit.ly/lumen-8\n🔥 - Twig com Slim Framework: Módulo 01: http://bit.ly/twig-com-slim-framework\n🔥 - Twig com Slim Framework: Módulo 02: http://bit.ly/twig-com-slim-modulo-02\n🔥 - Twig com Slim Framework: Módulo 03: https://bit.ly/twig-com-slim-modulo-03\n🔥 - Twig com Slim Framework: Módulo 04: https://bit.ly/twig-com-slim-modulo-04\n🔥 - Twig com Slim Framework: Módulo 05: https://bit.ly/twig-com-slim-modulo-05\n🔥 - Twig com Slim Framework: Módulo 06: https://bit.ly/twig-com-slim-modulo-06\n🔥 - Twig com Slim Framework: Módulo 07: https://bit.ly/twig-com-slim-modulo-07\n🔥 - Twig com Slim Framework: Módulo 08: https://bit.ly/twig-com-slim-modulo-08\n🔥 - Twig com Slim Framework: Módulo 09: https://bit.ly/twig-com-slim-modulo-09\n🔥 - Twig com Slim Framework: Módulo 10: https://bit.ly/twig-com-slim-moudlo-10\n���� - Checkout com Paypal: https://bit.ly/checkout-com-paypal\n🔥 - Controle Acesso Administrativo: https://bit.ly/controle-acesso-administrativo\n🔥 - Criando MVC e Site do Zero: https://bit.ly/criando-mvc-e-site-do-zero\n🔥 - Criando Site com Painel Administrativo: https://bit.ly/site-com-painel-administrativo\n🔥- JWT com PHP: https://bit.ly/curso-jwt-com-php\n🔥- Loja Virtual com PHP:  https://bit.ly/loja-virtual-com-php\n🔥- Visual Studio Code: https://bit.ly/curso-visual-studio-code\n🔥- Sistema de Templates com PHP: https://bit.ly/sistema-templates-do-zero-com-php\n_\nNesse canal você encontra aulas e cursos sobre PHP e Javascript, do zero ao Full-Stack.\nAs aulas são sempre direto ao ponto, sem enrolação, com o editor aberto do início ao fim.",
+      "description": "➤ SEJA MEMBRO: http://bit.ly/seja-membro-clube-full-stack\n➤ CURSOS NA UDEMY: https://bit.ly/cursos-clube-udemy\n➤ ASSINE NOSSA NEWSLETTER: https://www.getrevue.co/profile/clube-full-stack\n_\n👇Principais Playlists\n🔥 - Site com Typescript:  http://bit.ly/site-com-typescript\n🔥 - PHP profissional Orientado a Objetos: https://bit.ly/php-profissional-orientado-a-objetos\n🔥 - PHP Profissional: http://bit.ly/php-profissional-youyube\n🔥 - PHP para quem entende PHP: https://bit.ly/php-para-quem-entende-php\n🔥 - Editando linha dinamicamente com js puro: https://bit.ly/editando-linha-dinamicamente-com-js-puro\n🔥- Sistema de Templates do Zero: https://bit.ly/sistema-templates-do-zero-com-php\n🔥 - Git e GitHub na prática: https://bit.ly/git-e-github-na-pratica\n🔥 - Criando uma Query Builder com TDD no PHP: https://bit.ly/criando-query-builder-com-tdd-no-php\n🔥 - Sistema de Rotas com PHP: https://bit.ly/rotas-simples-com-php\n🔥 - PHP: https://bit.ly/aulas-de-php\n🔥 - Typescript para iniciantes: http://bit.ly/typescript-para-iniciantes\n🔥 - Novidades do PHP 8: http://bit.ly/novidades-php-8\n🔥 - Como configurar ambiente PHP no windows: https://bit.ly/ambiente-php-no-windows\n🔥 - Javascript para Iniciantes: http://bit.ly/javascript-iniciantes\n🔥 - Javascript Fundamental: http://bit.ly/javascript-fundamental\n🔥 - Checkout Pagseguro: http://bit.ly/checkout-pagseguro-youtube\n🔥 - Checkout Transparente Pagseguro: http://bit.ly/checkout-transparente-pagseguro\n🔥 - Assinaturas Pagseguro: http://bit.ly/assinaturas-pagseguro\n🔥 - Laravel 5.5: http://bit.ly/laravel55-youtube\n🔥 - Lumen 8 - http://bit.ly/lumen-8\n🔥 - Twig com Slim Framework: Módulo 01: http://bit.ly/twig-com-slim-framework\n🔥 - Twig com Slim Framework: Módulo 02: http://bit.ly/twig-com-slim-modulo-02\n🔥 - Twig com Slim Framework: Módulo 03: https://bit.ly/twig-com-slim-modulo-03\n🔥 - Twig com Slim Framework: Módulo 04: https://bit.ly/twig-com-slim-modulo-04\n🔥 - Twig com Slim Framework: Módulo 05: https://bit.ly/twig-com-slim-modulo-05\n🔥 - Twig com Slim Framework: Módulo 06: https://bit.ly/twig-com-slim-modulo-06\n🔥 - Twig com Slim Framework: Módulo 07: https://bit.ly/twig-com-slim-modulo-07\n🔥 - Twig com Slim Framework: Módulo 08: https://bit.ly/twig-com-slim-modulo-08\n🔥 - Twig com Slim Framework: Módulo 09: https://bit.ly/twig-com-slim-modulo-09\n🔥 - Twig com Slim Framework: Módulo 10: https://bit.ly/twig-com-slim-moudlo-10\n🔥 - Checkout com Paypal: https://bit.ly/checkout-com-paypal\n🔥 - Controle Acesso Administrativo: https://bit.ly/controle-acesso-administrativo\n🔥 - Criando MVC e Site do Zero: https://bit.ly/criando-mvc-e-site-do-zero\n🔥 - Criando Site com Painel Administrativo: https://bit.ly/site-com-painel-administrativo\n🔥- JWT com PHP: https://bit.ly/curso-jwt-com-php\n🔥- Loja Virtual com PHP:  https://bit.ly/loja-virtual-com-php\n🔥- Visual Studio Code: https://bit.ly/curso-visual-studio-code\n🔥- Sistema de Templates com PHP: https://bit.ly/sistema-templates-do-zero-com-php\n_\nNesse canal você encontra aulas e cursos sobre PHP e Javascript, do zero ao Full-Stack.\nAs aulas são sempre direto ao ponto, sem enrolação, com o editor aberto do início ao fim.",
       "thumbnails": {
         "default": {
           "url": "https://i.ytimg.com/vi/CDxZ_rHyiP0/default.jpg",
@@ -7472,7 +7472,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "8c_nopwUNa_1OCL4bWkmC94135g",
+    "etag": "oAl9-jqSyxbyVfwfvngQ0JFrRes",
     "id": "g2owVghzXzY",
     "snippet": {
       "publishedAt": "2022-10-08T05:17:18Z",
@@ -8914,7 +8914,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "S80kpndTM4qrtyPSUduYrz8O-kQ",
+    "etag": "gSajfd9x1eMiyHTlWe1hxePJ7oI",
     "id": "Im_xcqRUE9o",
     "snippet": {
       "publishedAt": "2024-11-19T13:08:37Z",
@@ -8955,7 +8955,8 @@
       "localized": {
         "title": "Check Daisy UI một cách chi tiết, có phải là một lựa chọn tốt cho xây giao diện web",
         "description": "Thấy video hay, hữu ích hãy để lại like, comment, chia sẻ và đăng ký kênh để ủng hộ mình nhé. Xin cảm ơn.\n\n#webdev #review #web #dev #talk #chiase #kinhnghiem #exp #thought #develop #vinhweb \n\nFacebook Group: https://www.facebook.com/groups/743442745155489\nDiscord Channel: https://discord.gg/k2GCa8F6wW\nAe tham gia nhóm để thảo luận cho thoải mái nhé!"
-      }
+      },
+      "defaultAudioLanguage": "vi"
     },
     "status": {
       "uploadStatus": "processed",
