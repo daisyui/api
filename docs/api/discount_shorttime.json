@@ -1,21 +1,21 @@
 {
   "data": {
-    "id": "dis_6XD0whwzQT54Pdk9aq3h9G",
+    "id": "dis_3sHMUBO8LN83Wb8AHBmN8G",
     "attributes": {
       "name": "Limited time discount code!",
-      "code": "LTDB26MUVW7M",
+      "code": "LTDCDB836582",
       "amount": 20,
-      "expires_at": "2026-12-14T08:11:53.588Z",
+      "expires_at": "2026-12-15T06:27:21.666Z",
       "applies_to_products": [
-        "prod_4HV43h2tqQRp4ngVs8fOwh",
-        "prod_7Afxj3jdiMxWf0ZU0251V2",
-        "prod_34XVCvgDFmS40gbUSaQm90",
-        "prod_2OCda6p9ogQBSDmbA2Y5ou",
-        "prod_6w7BbA5UVpkH2Y0RSf8cfg",
-        "prod_1vkQ4tab7bl4LcopLGVb64",
-        "prod_5MydTlhSPfwzxNJRnf0qkJ",
-        "prod_4KKOyL4xExMtlhf3JaPBa8",
-        "prod_zdNmz3m6JfzZNXjWwyEYC"
+        "prod_4bRdZVMQb6QfydHMXMBjG5",
+        "prod_1b0GJj59ORMjGvf2G1Czjh",
+        "prod_zdNmz3m6JfzZNXjWwyEYC",
+        "prod_3Ni06bDdsm6gJntYKRDiCo",
+        "prod_6sDiC5PdavUVNvWsgU1oNJ",
+        "prod_3RBS5pN9hDwM700ZAt7i63",
+        "prod_2bqBD0ltsFD21PKMYtSmwC",
+        "prod_43046ZR98YJIZ59MGmDlGT",
+        "prod_k5xgnybTeo9v0TIiEQXnm"
       ]
     }
   }
